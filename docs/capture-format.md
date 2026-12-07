@@ -57,6 +57,9 @@ setting changes it.
 }
 ```
 
+The calibration values in this example are from the nuScenes dataset (CC BY-NC-SA 4.0, see
+[NOTICE.md](../NOTICE.md)).
+
 ## Conventions (the same as nuScenes)
 
 - **Global frame:** right-handed, metres, x forward / y left / z up, fixed for the scene (Unity's world turned into

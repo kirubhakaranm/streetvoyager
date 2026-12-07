@@ -1,6 +1,7 @@
 {
   "name": "nuScenes 6-camera surround rig",
   "source": "nuScenes v1.0-mini calibrated_sensor, scene-0916 (vehicle n015, singapore-queenstown)",
+  "license": "Calibration values from the nuScenes dataset (https://www.nuscenes.org) by Motional, under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); converted to this layout. This file is under the same licence, not MIT.",
   "frame": "nuScenes ego frame: origin at the rear axle on the ground, x forward, y left, z up (metres); rotation = camera-to-ego quaternion (w, x, y, z); camera axes x right, y down, z forward (OpenCV); fx fy cx cy in pixels",
   "columns": 3,
   "layout": [

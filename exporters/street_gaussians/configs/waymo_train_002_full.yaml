@@ -1,5 +1,7 @@
 # Street Gaussians, Waymo scene 002: higher-quality run.
-# Based on configs/example/waymo_train_002.yaml (3 front cameras, frames 98-198, 50k steps).
+# Based on configs/example/waymo_train_002.yaml (3 front cameras, frames 98-198, 50k steps) from Street Gaussians,
+# Copyright (c) 2026 ZJU3DV Group at Zhejiang University, under the Project Registration License v1.0
+# (LICENSE-street_gaussians.md in this folder).
 # Changes: all 5 cameras, all 199 frames, per-camera colour correction, stronger LiDAR depth,
 # longer training to match ~3.3x more images (995 vs 303).
 # Copy to street_gaussians/configs/example/ on the pod.

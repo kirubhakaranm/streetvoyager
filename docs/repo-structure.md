@@ -25,6 +25,7 @@ streetvoyager/
 │   └── example/scene.json       an example scene manifest
 │
 ├── third_party/unity-gaussian-splatting-patches/   applied in getting-started step 1
+│   ├── LICENSE.md               the renderer's MIT licence, which the patches keep
 │   ├── 0001-composite-skip-empty-pixels.patch    no black holes where no splat is drawn
 │   └── 0002-respect-camera-culling-mask.patch    cameras can leave splat objects out
 │
@@ -33,7 +34,9 @@ streetvoyager/
 │   ├── common/splat_io.py       shared PLY writing, conversion to Unity
 │   ├── street_gaussians/        Waymo scenes
 │   │   ├── export.py            Street Gaussians model → PLYs + tracks
-│   │   └── configs/waymo_train_002_full.yaml   training config for Waymo scene 002
+│   │   └── configs/
+│   │       ├── waymo_train_002_full.yaml   training config for Waymo scene 002
+│   │       └── LICENSE-street_gaussians.md the licence of the config it is based on
 │   ├── drivestudio/             nuScenes scenes
 │   │   ├── run_scene.sh         preprocess, train and export one scene
 │   │   ├── export.py            DriveStudio / OmniRe model → PLYs + tracks
@@ -164,9 +167,9 @@ streetvoyager/
             └── Resources/StreetVoyager/
                 ├── Brand/wordmark.png   the STREET VOYAGER logo
                 ├── Fonts/SVDisplay-Bold.ttf, OFL.txt    logo font and its licence
-                ├── Icons/MaterialIcons-Regular.ttf      button icons
+                ├── Icons/MaterialIcons-Regular.ttf, LICENSE.txt   button icons and their licence
                 ├── NOTICE.md            credits for the fonts and icons
-                ├── Rigs/nuscenes_6cam.json, waymo_5cam.json, tesla_8cam.json   camera layouts
+                ├── Rigs/nuscenes_6cam.json, waymo_5cam.json, tesla_8cam.json   camera layouts (nuScenes: CC BY-NC-SA)
                 └── Shaders/             car interior, windows, floor, fade, menus on top, controllers
 ```
 

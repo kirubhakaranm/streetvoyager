@@ -75,4 +75,5 @@ Showcase 2026.
 
 ## License
 
-[MIT](LICENSE). Third-party material and data terms: [NOTICE.md](NOTICE.md).
+[MIT](LICENSE), except the third-party files listed in [NOTICE.md](NOTICE.md), which keep their own licences (the
+nuScenes camera calibration, for example, is CC BY-NC-SA 4.0).
