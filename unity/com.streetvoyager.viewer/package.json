@@ -1,0 +1,22 @@
+{
+  "name": "com.streetvoyager.viewer",
+  "version": "0.1.0",
+  "displayName": "StreetVoyager Viewer",
+  "description": "Explore and edit reconstructed driving scenes (3D Gaussian Splatting) in VR: traffic playback, time controls, car editing, driver / drone / bird's-eye / tabletop views, and a scene importer that builds a playable scene from a scene.json folder. Requires aras-p's Gaussian Splatting package (org.nesnausk.gaussian-splatting) with the patches in third_party/.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.inputsystem": "1.7.0",
+    "com.unity.xr.interaction.toolkit": "2.6.5",
+    "com.unity.ugui": "1.0.0"
+  },
+  "keywords": [
+    "gaussian splatting",
+    "vr",
+    "autonomous driving",
+    "xr"
+  ],
+  "author": {
+    "name": "Kirubhakaran Meenakshi Sundaram"
+  },
+  "license": "MIT"
+}

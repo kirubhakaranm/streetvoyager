@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "streetvoyager"
+version = "0.1.0"
+description = "Turn 3D Gaussian Splatting PLY files into explorable, editable VR street scenes"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = ["numpy>=1.21", "pillow>=9", "scipy>=1.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.5"]
+
+[project.scripts]
+streetvoyager = "streetvoyager.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

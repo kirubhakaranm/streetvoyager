@@ -1,0 +1,15 @@
+{
+    "name": "StreetVoyager.Runtime",
+    "rootNamespace": "StreetVoyager",
+    "references": [
+        "GaussianSplatting",
+        "Unity.InputSystem",
+        "Unity.XR.Interaction.Toolkit",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": true,
+    "noEngineReferences": false
+}

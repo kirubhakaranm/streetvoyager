@@ -1,0 +1,10 @@
+# Python formatting and linting for pipeline/, exporters/ and tools/ (https://docs.astral.sh/ruff/)
+line-length = 120
+target-version = "py39"
+
+[lint]
+select = ["E", "F", "W", "I"]   # pycodestyle, pyflakes, import order
+ignore = ["E501"]                 # long lines are left to the formatter
+
+[format]
+quote-style = "preserve"

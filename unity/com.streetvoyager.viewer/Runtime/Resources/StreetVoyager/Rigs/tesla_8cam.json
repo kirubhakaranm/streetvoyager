@@ -1,0 +1,178 @@
+{
+  "name": "Tesla-style 8-camera rig (approximate)",
+  "source": "Approximate layout from Tesla's public Autopilot camera description (3 forward, 2 forward-looking side in the B-pillars, 2 rearward-looking side in the front fenders, 1 rear), placed on a Model 3 body; Tesla does not publish exact mountings",
+  "frame": "nuScenes-style ego frame: origin at the rear axle on the ground, x forward, y left, z up (metres); rotation = camera-to-ego quaternion (w, x, y, z); camera axes x right, y down, z forward (OpenCV); fx fy cx cy in pixels",
+  "columns": 4,
+  "layout": [
+    "CAM_LEFT_PILLAR",
+    "CAM_MAIN",
+    "CAM_NARROW",
+    "CAM_RIGHT_PILLAR",
+    "CAM_LEFT_REPEATER",
+    "CAM_WIDE",
+    "CAM_REAR",
+    "CAM_RIGHT_REPEATER"
+  ],
+  "cameras": [
+    {
+      "name": "CAM_MAIN",
+      "translation": [
+        1.95,
+        0.0,
+        1.35
+      ],
+      "rotation": [
+        0.491198,
+        -0.50865,
+        0.50865,
+        -0.491198
+      ],
+      "fx": 1372.48,
+      "fy": 1372.48,
+      "cx": 640.0,
+      "cy": 480.0,
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "name": "CAM_NARROW",
+      "translation": [
+        1.95,
+        0.05,
+        1.35
+      ],
+      "rotation": [
+        0.495618,
+        -0.504344,
+        0.504344,
+        -0.495618
+      ],
+      "fx": 2029.82,
+      "fy": 2029.82,
+      "cx": 640.0,
+      "cy": 480.0,
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "name": "CAM_WIDE",
+      "translation": [
+        1.95,
+        -0.05,
+        1.35
+      ],
+      "rotation": [
+        0.482246,
+        -0.517145,
+        0.517145,
+        -0.482246
+      ],
+      "fx": 448.13,
+      "fy": 448.13,
+      "cx": 640.0,
+      "cy": 480.0,
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "name": "CAM_LEFT_PILLAR",
+      "translation": [
+        1.15,
+        0.88,
+        1.05
+      ],
+      "rotation": [
+        0.65257,
+        -0.712155,
+        0.190821,
+        -0.174856
+      ],
+      "fx": 640.0,
+      "fy": 640.0,
+      "cx": 640.0,
+      "cy": 480.0,
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "name": "CAM_RIGHT_PILLAR",
+      "translation": [
+        1.15,
+        -0.88,
+        1.05
+      ],
+      "rotation": [
+        0.174856,
+        -0.190821,
+        0.712155,
+        -0.65257
+      ],
+      "fx": 640.0,
+      "fy": 640.0,
+      "cx": 640.0,
+      "cy": 480.0,
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "name": "CAM_LEFT_REPEATER",
+      "translation": [
+        2.75,
+        0.92,
+        0.85
+      ],
+      "rotation": [
+        0.612293,
+        -0.6682,
+        -0.311587,
+        0.285517
+      ],
+      "fx": 762.72,
+      "fy": 762.72,
+      "cx": 640.0,
+      "cy": 480.0,
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "name": "CAM_RIGHT_REPEATER",
+      "translation": [
+        2.75,
+        -0.92,
+        0.85
+      ],
+      "rotation": [
+        -0.285517,
+        0.311587,
+        0.6682,
+        -0.612293
+      ],
+      "fx": 762.72,
+      "fy": 762.72,
+      "cx": 640.0,
+      "cy": 480.0,
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "name": "CAM_REAR",
+      "translation": [
+        -0.95,
+        0.0,
+        0.95
+      ],
+      "rotation": [
+        -0.430459,
+        0.560986,
+        0.560986,
+        -0.430459
+      ],
+      "fx": 369.5,
+      "fy": 369.5,
+      "cx": 640.0,
+      "cy": 480.0,
+      "width": 1280,
+      "height": 960
+    }
+  ]
+}

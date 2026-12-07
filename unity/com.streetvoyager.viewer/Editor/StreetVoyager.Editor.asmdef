@@ -1,0 +1,16 @@
+{
+    "name": "StreetVoyager.Editor",
+    "rootNamespace": "StreetVoyager.Editor",
+    "references": [
+        "StreetVoyager.Runtime",
+        "GaussianSplatting",
+        "GaussianSplattingEditor",
+        "Unity.InputSystem",
+        "Unity.XR.Interaction.Toolkit"
+    ],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": true,
+    "noEngineReferences": false
+}

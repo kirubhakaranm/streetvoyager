@@ -1,0 +1,116 @@
+{
+  "name": "Waymo 5-camera rig (approximate)",
+  "source": "Approximate layout from the Waymo Open Dataset documentation (roof-mounted, 50\u00b0 lenses); not the exact calibration of the recorded scene",
+  "frame": "nuScenes-style ego frame: origin at the rear axle on the ground, x forward, y left, z up (metres); rotation = camera-to-ego quaternion (w, x, y, z); camera axes x right, y down, z forward (OpenCV); fx fy cx cy in pixels",
+  "columns": 3,
+  "layout": [
+    "FRONT_LEFT",
+    "FRONT",
+    "FRONT_RIGHT",
+    "SIDE_LEFT",
+    "",
+    "SIDE_RIGHT"
+  ],
+  "cameras": [
+    {
+      "name": "FRONT",
+      "translation": [
+        1.54,
+        -0.02,
+        2.12
+      ],
+      "rotation": [
+        -0.5,
+        0.5,
+        -0.5,
+        0.5
+      ],
+      "fx": 2040.1,
+      "fy": 2040.1,
+      "cx": 960.0,
+      "cy": 640.0,
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "name": "FRONT_LEFT",
+      "translation": [
+        1.5,
+        0.1,
+        2.12
+      ],
+      "rotation": [
+        0.653281,
+        -0.653281,
+        0.270598,
+        -0.270598
+      ],
+      "fx": 2040.1,
+      "fy": 2040.1,
+      "cx": 960.0,
+      "cy": 640.0,
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "name": "FRONT_RIGHT",
+      "translation": [
+        1.5,
+        -0.1,
+        2.12
+      ],
+      "rotation": [
+        -0.270598,
+        0.270598,
+        -0.653281,
+        0.653281
+      ],
+      "fx": 2040.1,
+      "fy": 2040.1,
+      "cx": 960.0,
+      "cy": 640.0,
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "name": "SIDE_LEFT",
+      "translation": [
+        1.43,
+        0.12,
+        2.1
+      ],
+      "rotation": [
+        0.707107,
+        -0.707107,
+        0.0,
+        -0.0
+      ],
+      "fx": 2040.1,
+      "fy": 2040.1,
+      "cx": 960.0,
+      "cy": 443.0,
+      "width": 1920,
+      "height": 886
+    },
+    {
+      "name": "SIDE_RIGHT",
+      "translation": [
+        1.43,
+        -0.12,
+        2.1
+      ],
+      "rotation": [
+        -0.0,
+        0.0,
+        -0.707107,
+        0.707107
+      ],
+      "fx": 2040.1,
+      "fy": 2040.1,
+      "cx": 960.0,
+      "cy": 443.0,
+      "width": 1920,
+      "height": 886
+    }
+  ]
+}

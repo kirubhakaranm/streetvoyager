@@ -1,0 +1,18 @@
+{
+  "format": "streetvoyager-scene",
+  "version": 1,
+  "name": "example",
+  "background": {"id": "bg", "file": "background.ply", "splats": 4772046, "sh_degree": 3, "class": "background", "source_name": "background.ply", "animated": false},
+  "objects": [
+    {"id": "car_01", "file": "objects/car_01.ply", "splats": 31385, "sh_degree": 3, "class": "vehicle", "source_name": "obj_000", "animated": true},
+    {"id": "car_02", "file": "objects/car_02.ply", "splats": 9150, "sh_degree": 3, "class": "vehicle", "source_name": "obj_001", "animated": true},
+    {"id": "pedestrian_01", "file": "objects/pedestrian_01.ply", "splats": 40, "sh_degree": 3, "class": "pedestrian", "source_name": "obj_017", "animated": true}
+  ],
+  "tracks": "tracks.json",
+  "ego": "ego.json",
+  "sky": "sky.png",
+  "fps": 10,
+  "units": "meters",
+  "up_axis": "y",
+  "notes": "Example manifest only (no data). Real scenes are made with `streetvoyager ingest`."
+}

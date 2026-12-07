@@ -1,0 +1,136 @@
+{
+  "name": "nuScenes 6-camera surround rig",
+  "source": "nuScenes v1.0-mini calibrated_sensor, scene-0916 (vehicle n015, singapore-queenstown)",
+  "frame": "nuScenes ego frame: origin at the rear axle on the ground, x forward, y left, z up (metres); rotation = camera-to-ego quaternion (w, x, y, z); camera axes x right, y down, z forward (OpenCV); fx fy cx cy in pixels",
+  "columns": 3,
+  "layout": [
+    "CAM_FRONT_LEFT",
+    "CAM_FRONT",
+    "CAM_FRONT_RIGHT",
+    "CAM_BACK_LEFT",
+    "CAM_BACK",
+    "CAM_BACK_RIGHT"
+  ],
+  "cameras": [
+    {
+      "name": "CAM_FRONT",
+      "translation": [
+        1.70079,
+        0.01595,
+        1.51096
+      ],
+      "rotation": [
+        0.499802,
+        -0.503032,
+        0.49978,
+        -0.497371
+      ],
+      "fx": 1266.417,
+      "fy": 1266.417,
+      "cx": 816.267,
+      "cy": 491.507,
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "name": "CAM_FRONT_RIGHT",
+      "translation": [
+        1.55085,
+        -0.4934,
+        1.49575
+      ],
+      "rotation": [
+        0.206035,
+        -0.202694,
+        0.682451,
+        -0.671361
+      ],
+      "fx": 1260.847,
+      "fy": 1260.847,
+      "cx": 807.968,
+      "cy": 495.334,
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "name": "CAM_BACK_RIGHT",
+      "translation": [
+        1.01488,
+        -0.48057,
+        1.5624
+      ],
+      "rotation": [
+        0.12281,
+        -0.132401,
+        -0.700431,
+        0.690496
+      ],
+      "fx": 1259.514,
+      "fy": 1259.514,
+      "cx": 807.253,
+      "cy": 501.196,
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "name": "CAM_BACK",
+      "translation": [
+        0.02833,
+        0.00345,
+        1.5791
+      ],
+      "rotation": [
+        0.503787,
+        -0.497402,
+        -0.494185,
+        0.50455
+      ],
+      "fx": 809.221,
+      "fy": 809.221,
+      "cx": 829.22,
+      "cy": 481.778,
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "name": "CAM_BACK_LEFT",
+      "translation": [
+        1.03569,
+        0.4848,
+        1.59097
+      ],
+      "rotation": [
+        0.692419,
+        -0.703162,
+        -0.116483,
+        0.112033
+      ],
+      "fx": 1256.741,
+      "fy": 1256.741,
+      "cx": 792.113,
+      "cy": 492.776,
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "name": "CAM_FRONT_LEFT",
+      "translation": [
+        1.52388,
+        0.49463,
+        1.50933
+      ],
+      "rotation": [
+        0.675727,
+        -0.673627,
+        0.21214,
+        -0.211228
+      ],
+      "fx": 1272.598,
+      "fy": 1272.598,
+      "cx": 826.615,
+      "cy": 479.752,
+      "width": 1600,
+      "height": 900
+    }
+  ]
+}

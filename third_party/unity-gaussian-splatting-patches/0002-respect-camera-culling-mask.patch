@@ -1,0 +1,14 @@
+diff --git a/package/Runtime/GaussianSplatRenderer.cs b/package/Runtime/GaussianSplatRenderer.cs
+index 9e080b9..df3f1ce 100644
+--- a/package/Runtime/GaussianSplatRenderer.cs
++++ b/package/Runtime/GaussianSplatRenderer.cs
+@@ -81,6 +81,9 @@ namespace GaussianSplatting.Runtime
+                 var gs = kvp.Key;
+                 if (gs == null || !gs.isActiveAndEnabled || !gs.HasValidAsset || !gs.HasValidRenderSetup)
+                     continue;
++                // respect the camera's culling mask, so a camera can be set up to not see splats
++                if ((cam.cullingMask & (1 << gs.gameObject.layer)) == 0)
++                    continue;
+                 m_ActiveSplats.Add((kvp.Key, kvp.Value));
+             }
+             if (m_ActiveSplats.Count == 0)

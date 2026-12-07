@@ -1,0 +1,14 @@
+diff --git a/package/Shaders/GaussianComposite.shader b/package/Shaders/GaussianComposite.shader
+index 7a953ab..c17091a 100644
+--- a/package/Shaders/GaussianComposite.shader
++++ b/package/Shaders/GaussianComposite.shader
+@@ -35,6 +35,9 @@ Texture2D _GaussianSplatRT;
+ half4 frag (v2f i) : SV_Target
+ {
+     half4 col = _GaussianSplatRT.Load(int3(i.vertex.xy, 0));
++    // no splat coverage: keep what is behind (skybox); col.rgb/0 is NaN and shows as black on Metal
++    if (col.a <= 1.0e-4)
++        discard;
+     return float4(GammaToLinearSpace(col.rgb/col.a),col.a);
+ }
+ ENDCG

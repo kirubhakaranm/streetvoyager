@@ -1,0 +1,37 @@
+# the splat renderer, cloned and patched by each user (docs/getting-started.md)
+deps/
+
+# python
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# scene data (hundreds of MB per scene); only the example manifest is kept
+scenes/*/
+!scenes/example/
+
+# unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+BEV_Captures/
+Captures/
+*.log
+# made on each machine: imported scenes, local car models, XRI Starter Assets (imported from the Package Manager)
+unity/StreetVoyagerProject/Assets/StreetVoyagerScenes*
+unity/StreetVoyagerProject/Assets/StreetVoyagerLocal*
+unity/StreetVoyagerProject/Assets/Samples*
+*.csproj
+*.sln
+
+.DS_Store
+
+# intermediate files (pruned backgrounds etc.)
+work/
